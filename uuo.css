@@ -1,0 +1,28 @@
+p {
+  font-size: 30px;
+
+  text-align: center;
+}
+h1 {
+
+    text-align: center;
+
+  font-size: 40px;
+}
+.call-btn {
+  display: block;
+  margin: 20px auto;
+}
+.call-btn {
+  display: block;
+  width: 500px;
+  margin: 30px auto;
+  padding: 18px;
+  text-align: center;
+  background-color: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
